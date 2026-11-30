@@ -1,7 +1,7 @@
 # Vitrina
 
-The apt repository for Editora, Termina, Torrenta, Mirada, Nux, Modula and jkit, served at
-<https://vitrina-project.dev>.
+The apt repository for Editora, Termina, Torrenta, Mirada, Nux, Modula, jkit and Pantalla, served
+at <https://vitrina-project.dev>.
 
 Nothing is committed here but the list of apps and the builder. Every build downloads the `.deb`
 files from each app's latest GitHub release, rebuilds the repository from scratch, signs it with
@@ -32,7 +32,9 @@ The published site:
 - By hand, from the Actions tab
 
 If any app's latest release has no `.deb`, the build fails and the previous deployment stays up,
-so an app never vanishes from the repository because of one bad release.
+so an app never vanishes from the repository because of one bad release. An app with no release
+at all yet (just added, first release not tagged) is skipped with a warning instead, and appears
+at the first build after its first release.
 
 ## Adding an app
 
