@@ -1,7 +1,7 @@
 # Vitrina
 
-The apt repository for Editora, Termina, Torrenta, Mirada, Nux, Modula, jkit and Pantalla, served
-at <https://vitrina-project.dev>.
+The apt repository for Editora, Termina, Torrenta, Mirada, Nux, Modula, jkit, Pantalla and
+Brisa, served at <https://vitrina-project.dev>.
 
 Nothing is committed here but the list of apps and the builder. Every build downloads the `.deb`
 files from each app's latest GitHub release, rebuilds the repository from scratch, signs it with
